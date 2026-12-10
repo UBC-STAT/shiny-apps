@@ -1,0 +1,9 @@
+title,url,topics,repo,type
+Carrot Bootstrapping Applet,app-pages/carrot-bootstrap/,Sampling;Bootstrapping; Proportions,,App; Activity;
+Sampling from a Normal Distribution,https://statspace.elearning.ubc.ca/handle/123456789/42,Sampling;Normal Distribution; Sample Means,https://github.com/UBC-DSCI/dataviz-r,App
+Effective Data Visualization With R,https://statspace.elearning.ubc.ca/handle/123456789/332,Data Visualization; Exploratory Data Analysis,https://github.com/UBC-STAT/shiny-apps/tree/main/accepted-apps/code-if-no-repo/2021-12-09-Gaussian-Mixture-Model,App; Activity
+Normal Distribution Calculator,https://shiny-apps.stat.ubc.ca/phase_definitions/,Normal Distribution; Probabilities; Quantiles,https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-01-18-Normal-Distribution-Calculator.md,App
+Confidence intervals for the mean,https://statspace.elearning.ubc.ca/handle/123456789/75,Confidence Intervals; Means,https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-02-23-Confidence-Intervals-for-the-Mean.md,
+Sampling from a non-Normally distributed population (CLT),https://statspace.elearning.ubc.ca/handle/123456789/76,Central Limit Theorem; Sampling; Non-normal data,https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-02-23-sampling-from-a-non-Normally-distributed-population-CLT.md,App
+Bayesian Analysis of Binary Data,https://statspace.elearning.ubc.ca/handle/123456789/403,"Bayesian Inference, Non-normal data, Bernoulli data",https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-05-24-Bayesian-Analysis-of-Binary-Data.md,App
+Bayesian Analysis of Normal Data,https://statspace.elearning.ubc.ca/handle/123456789/404,"Bayesian Inference, Normal data, Bernoulli data",https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-04-24-Bayesian-Analysis-of-Normal-Data.md,App

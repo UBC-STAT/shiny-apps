@@ -1,0 +1,156 @@
+[
+  {
+    "objectID": "submission.html",
+    "href": "submission.html",
+    "title": "Submit An App",
+    "section": "",
+    "text": "You can submit your App as an Issue in the associated GitHub repository."
+  },
+  {
+    "objectID": "accepted-apps/2022-01-18-Normal-Distribution-Calculator.html",
+    "href": "accepted-apps/2022-01-18-Normal-Distribution-Calculator.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Ian Murphy\nTITLE: Normal Distribution Calculator\nMAIN TOPIC: Normal Distribution Probabilities and Quantiles\nDESCRIPTION: The app calculates Gaussian probabilities and Quantiles\nLINK TO DEPLOYED APP: https://shiny-apps.stat.ubc.ca/phase_definitions/\n\n\n\n\n\n\n\nLicense information is optional on submission but will be required for posting in the repo:\n\n\n- LICENSE: MIT\n\n\n\nThe following information is optional:\n\nLINK TO REPOSITORY: NA\nLEVEL OF DEPLOYMENT: ready for use\nE-MAIL ADDRESS: ian.murphy@ufl.edu\nCOURSES FOR USE: originally developed for STAT 302 but can be used for any course that deals with probability and Normal calculations\nPREREQUISITES:\n\nKnowledge of Normal distribution and basic probability laws\nprerequisite 2\n\nLEARNING OBJECTIVES:\n\nlearning objective 1: leave four spaces to indent within a list\n\nlearning objective 1.1: another four spaces\nlearning objective 1.2\n\nlearning objective 2\n\nACCOMPANYING ACTIVITY: [is there an activity related to the app?]\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "accepted-apps/2022-02-23-Confidence-Intervals-for-the-Mean.html",
+    "href": "accepted-apps/2022-02-23-Confidence-Intervals-for-the-Mean.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Flexible Learning in Statistics Team\nTITLE: Confidence intervals for the mean\nMAIN TOPIC: Confidence intervals for the mean\nDESCRIPTION: This web visualization shows the meaning of a confidence interval, calculating confidence intervals of the means of repeated samples. This includes the app and activity sheets. Main developer was Michael Whitlock.\nLINK TO DEPLOYED APP: https://statspace.elearning.ubc.ca/handle/123456789/75\nLICENSE: CC0\nLINK TO REPOSITORY:\nLEVEL OF DEPLOYMENT: ready for use\nE-MAIL ADDRESS: statspace@stat.ubc.ca\nCOURSES FOR USE: any intro stat course at any level\nPREREQUISITES: see resources\nLEARNING OBJECTIVES: see resources\nACCOMPANYING ACTIVITY: yes\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "accepted-apps/2021-11-29-effective-data-visualization-with-r.html",
+    "href": "accepted-apps/2021-11-29-effective-data-visualization-with-r.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Gian Carlo Diluvi, Tiffany Timbers, Trevor Campbell, Harmeet Gil, Ian Flores Isaca, Melissa Lee, Sonja Isberg\nTITLE: Effective Data Visualization With R\nMAIN TOPIC: Exploratory data analysis\nDESCRIPTION: Students use an online interactive Shiny app to generate visual displays to answer multiple research questions for two case studies\nLINK TO DEPLOYED APP: https://statspace.elearning.ubc.ca/handle/123456789/332\nLICENSE: CC BY-NC-SA 4.0\nLINK TO REPOSITORY: https://github.com/UBC-DSCI/dataviz-r\nLEVEL OF DEPLOYMENT: ready for use\nE-MAIL ADDRESS: gian.diluvi@stat.ubc.ca\nCOURSES FOR USE: DSCI 100\nPREREQUISITES:\n\nInterpret scatter plots, line plots, bar plots, and histograms.\nFamiliarity with the R programming language, and specifically with the dplyR and ggplot2 packages.\nYou should be familiar with:\n\nthe pipe %&gt;% and the mutate, filter, group_by, summarise, top_n, arrange, and different join functions.\nwhat aesthetics, geometries, and scales are in ggplot2, and how to add new layers to a ggplot object\n\n\nLEARNING OBJECTIVES:\n\nGiven a dataset and a question, select an appropriate plot type (scatter plot, line plot, bar plot or histogram) and use R to create a visualization that best answers the question\nGiven a visualization and a question, evaluate the effectiveness of the visualization and suggest improvements to better answer the question\nInterpret the visualization in the context of the research question\nReferring to the visualization, communicate the conclusions in nontechnical terms\nUse the ggplot2 library in R to create and refine the above visualizations\n\nACCOMPANYING ACTIVITY: none\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "accepted-apps/2021-12-09-Gaussian-Mixture-Model.html",
+    "href": "accepted-apps/2021-12-09-Gaussian-Mixture-Model.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Marie Auger-Méthé\nTITLE: Gaussian Mixture Model\nMAIN TOPIC: Exploring how parameters of a simple Gaussian mixture model changes the shape of the resulting distribution\nDESCRIPTION: The app allows user to change the 5 parameters of a simple Gaussian mixture model, and show simultaneously the changes in the components and the mixture distribution.\nLINK TO DEPLOYED APP: https://stat300.stat.ubc.ca/Gaussian_Mixture_Model/\nLICENSE: CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International)\nLINK TO REPOSITORY: [for collaboration purposes, the app should be in its own repository]\nLEVEL OF DEPLOYMENT: ready for use\nE-MAIL ADDRESS: auger-methe@stat.ubc.ca\nCOURSES FOR USE: STAT 547N\nACCOMPANYING ACTIVITY: Yes.\n\nThe students are asked before receiving the link to the app:\n\nCan you write a simple mixture model that combines two normal distributions?\nCan you draw an example of what it would look like?\n\nAfter answering these questions, the students are given the link to the app and asked to change the values p, m1, and s1."
+  },
+  {
+    "objectID": "accepted-apps/code-if-no-repo/2021-12-09-Gaussian-Mixture-Model/license.html",
+    "href": "accepted-apps/code-if-no-repo/2021-12-09-Gaussian-Mixture-Model/license.html",
+    "title": " ",
+    "section": "",
+    "text": "This app is licensed under CC BY-NC-SA 4.0"
+  },
+  {
+    "objectID": "workflow.html",
+    "href": "workflow.html",
+    "title": "Handling Submissions",
+    "section": "",
+    "text": "Go to issues; \nIn open issues, select the submission you want to process. For example, in this case, we will process “Shiny App: Effective Data Visualization With R”. \nHere, you are going to see the submission. There are mainly three parts for the submission:\n\nThe red part is required\nThe orange part is also required before acceptance, but some authors might not know what to use before, and some support on our part might be necessary. We can communicate with the authors. We can point them to our license file.\nThe blue part is not required at all. It is ok if the authors do not fill those in. \n\nPlease check that the required information is there, that all links work, and that the app runs and seems to be the correct one for the title.\nIf necessary, we can reply to the issue to communicate with the author. Reply by scrolling to the end of the issue page, filling in the blank message box and pressing the green “Comment” box.\nOnce the app is accepted, go to the three dots and click on edit: \nYou should now be able to edit the text. Please do not change anything in this text. We just want to copy it. Please cmd + A on MAC or ctrl + A on Windows/Linux to select all the text. Then press cmd + C (MAC) or ctrl + C (Windows/Linux) to copy the text. Then click on Cancel button at the bottom of the comment. \nNext, go to accepted-apps folder. \nCreate a new file: \nPaste the content you copied from the issue cmd + V (MAC) or ctrl + V (Windows/Linux). Name the file as YYYY-MM-DD-title-of-the-app.md. Use - for whitespaces and remember to add the .md at the end. \nCommit the file (a green button at the very bottom of the page).\nClose the issue: go to the specific issue page, scroll down to the bottom, fill in the message box “Thank you for your submission. It now appears in the Shiny Repo.” Press “Close issue”.\n\nThat’s it!\n\n\n\nIf the authors submit by e-mail, the workflow is very similar to what we did above. But in that case, the information will be in the e-mail, and must be copied from there. But then, we create a file in accepted-apps folder the same way.\nFor e-mail submissions, make sure to take a screenshot of the e-mail with the metadata (day, hour, title, from, to) and the app info. Then, save the screenshot in a folder called e-mail submission.\nDon’t forget to email the submitter, once the submission has been processed."
+  },
+  {
+    "objectID": "workflow.html#submission-by-issue",
+    "href": "workflow.html#submission-by-issue",
+    "title": "Handling Submissions",
+    "section": "",
+    "text": "Go to issues; \nIn open issues, select the submission you want to process. For example, in this case, we will process “Shiny App: Effective Data Visualization With R”. \nHere, you are going to see the submission. There are mainly three parts for the submission:\n\nThe red part is required\nThe orange part is also required before acceptance, but some authors might not know what to use before, and some support on our part might be necessary. We can communicate with the authors. We can point them to our license file.\nThe blue part is not required at all. It is ok if the authors do not fill those in. \n\nPlease check that the required information is there, that all links work, and that the app runs and seems to be the correct one for the title.\nIf necessary, we can reply to the issue to communicate with the author. Reply by scrolling to the end of the issue page, filling in the blank message box and pressing the green “Comment” box.\nOnce the app is accepted, go to the three dots and click on edit: \nYou should now be able to edit the text. Please do not change anything in this text. We just want to copy it. Please cmd + A on MAC or ctrl + A on Windows/Linux to select all the text. Then press cmd + C (MAC) or ctrl + C (Windows/Linux) to copy the text. Then click on Cancel button at the bottom of the comment. \nNext, go to accepted-apps folder. \nCreate a new file: \nPaste the content you copied from the issue cmd + V (MAC) or ctrl + V (Windows/Linux). Name the file as YYYY-MM-DD-title-of-the-app.md. Use - for whitespaces and remember to add the .md at the end. \nCommit the file (a green button at the very bottom of the page).\nClose the issue: go to the specific issue page, scroll down to the bottom, fill in the message box “Thank you for your submission. It now appears in the Shiny Repo.” Press “Close issue”.\n\nThat’s it!"
+  },
+  {
+    "objectID": "workflow.html#submission-by-e-mail",
+    "href": "workflow.html#submission-by-e-mail",
+    "title": "Handling Submissions",
+    "section": "",
+    "text": "If the authors submit by e-mail, the workflow is very similar to what we did above. But in that case, the information will be in the e-mail, and must be copied from there. But then, we create a file in accepted-apps folder the same way.\nFor e-mail submissions, make sure to take a screenshot of the e-mail with the metadata (day, hour, title, from, to) and the app info. Then, save the screenshot in a folder called e-mail submission.\nDon’t forget to email the submitter, once the submission has been processed."
+  },
+  {
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": " ",
+    "section": "",
+    "text": "LICENSE YOUR WORK\nIf you would like to contribute to UBC-STAT/shiny-apps, you will have to choose a license. We do this to keep everyone honest and, if possible, keep material as open as possible. If we were to post your contribution with no license, then that means that the license is exclusive - all yours - no one else can even use it.\nWhen you submit a resource, you can specify a license. If you don’t, we will reach out to you. We can help you (although we are not lawyers).\nFor code, we recommend using - the MIT License or - the [GNU GPL v3](https://choosealicense.com/licenses/gpl-3.0/\nFor non-software material such as activity sheets, we recommend - Creative Commons CC0 or CC-By\nSome people use these brief desciptions: - a GPL means that any derivatives must also be given the same license - CC-0 means giving your work to the public domain - you won’t be cited or attributed - CC-by means you will be cited or attributed\nBut please rely on the legalese in the links below - or the advice of a colleague.\nNEED MORE INFORMATION? - How to choose a license - licensing a GitHub repo - Creative Commons licenses"
+  },
+  {
+    "objectID": "app-pages/carrot-bootstrap/index.html",
+    "href": "app-pages/carrot-bootstrap/index.html",
+    "title": "Bootstrapping with Carrots 🥕",
+    "section": "",
+    "text": "Connect the dots between the population, sample, and bootstrap sample with this interactive applet.\nA farmer has been tending to a large field of carrots and would like to evaluate their growth. The farmer is only willing to give you 30 random carrots to assess their growth.\nThis applet and associated activity was tested with small group of undergraduate students."
+  },
+  {
+    "objectID": "app-pages/carrot-bootstrap/index.html#description",
+    "href": "app-pages/carrot-bootstrap/index.html#description",
+    "title": "Bootstrapping with Carrots 🥕",
+    "section": "",
+    "text": "Connect the dots between the population, sample, and bootstrap sample with this interactive applet.\nA farmer has been tending to a large field of carrots and would like to evaluate their growth. The farmer is only willing to give you 30 random carrots to assess their growth.\nThis applet and associated activity was tested with small group of undergraduate students."
+  },
+  {
+    "objectID": "app-pages/carrot-bootstrap/index.html#learning-outcomes",
+    "href": "app-pages/carrot-bootstrap/index.html#learning-outcomes",
+    "title": "Bootstrapping with Carrots 🥕",
+    "section": "Learning outcomes:",
+    "text": "Learning outcomes:\nAfter the activity, students will be able to:\n\nIdentify that bootstrapping involves sampling with replacement\nCalculate bootstrap sample means/proportions\nCompare and contrast the population, sampling, and bootstrap distributions\nConstruct and interpret 95% plausible ranges"
+  },
+  {
+    "objectID": "app-pages/carrot-bootstrap/index.html#materials-needed",
+    "href": "app-pages/carrot-bootstrap/index.html#materials-needed",
+    "title": "Bootstrapping with Carrots 🥕",
+    "section": "Materials Needed",
+    "text": "Materials Needed\n\nActivity: Download Activity PDF Download Activity Source File (.qmd). (If you’d like to edit the activity, download and edit the source file.)\nLink to Applet: https://shiny-apps.stat.ubc.ca/bootstrapping-carrots/"
+  },
+  {
+    "objectID": "app-pages/carrot-bootstrap/index.html#directions",
+    "href": "app-pages/carrot-bootstrap/index.html#directions",
+    "title": "Bootstrapping with Carrots 🥕",
+    "section": "Directions",
+    "text": "Directions\n\nProvide students with the link to the applet and the activity\n(Optional) Do Part 1 together in class\nAllow students to work through the rest of the activity in pairs!"
+  },
+  {
+    "objectID": "app-pages/carrot-bootstrap/index.html#student-feedback",
+    "href": "app-pages/carrot-bootstrap/index.html#student-feedback",
+    "title": "Bootstrapping with Carrots 🥕",
+    "section": "Student Feedback",
+    "text": "Student Feedback\n\n“I was satisfied with this app because it seemed like it was meant to be a visual approach to learning”\n“I like that you can see some of the samples were drawn with replacement quite clearly”\n“[using only the] Jupyter worksheets [and not the applet], I had misconceptions about the whole concept at first”\n“It’s nice that the worksheet tells you the record the means”"
+  },
+  {
+    "objectID": "accepted-apps/code-if-no-repo/2022-01-18-Normal-Distribution-Calculator/license.html",
+    "href": "accepted-apps/code-if-no-repo/2022-01-18-Normal-Distribution-Calculator/license.html",
+    "title": " ",
+    "section": "",
+    "text": "This app is licensed under MIT"
+  },
+  {
+    "objectID": "accepted-apps/2022-04-24-Bayesian-Analysis-of-Normal-Data.html",
+    "href": "accepted-apps/2022-04-24-Bayesian-Analysis-of-Normal-Data.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Gian Carlo Diluvi\nTITLE: Bayesian Analysis of Normal Data\nMAIN TOPIC: Interactive Bayesian inference\nDESCRIPTION: Learn more about Bayesian inference, including prior specification and posterior analysis, for Normal data using an interactive online resource.\nLINK TO DEPLOYED APP: https://shiny-apps.stat.ubc.ca/FlexibleLearning/FirstBayes/Normal-Normal/\n\n\n\n\n\n\n\nLicense information is optional on submission but will be required for posting in the repo:\n\n\n- LICENSE: CC BY-NC-SA 4.0\n\n\n\nThe following information is optional:\n\nLINK TO REPOSITORY: https://github.com/GiankDiluvi/first-bayes-r\nLEVEL OF DEPLOYMENT: Ready for use\nE-MAIL ADDRESS: gian.diluvi@stat.ubc.ca\nCOURSES FOR USE: STAT 305\nPREREQUISITES:\n\nBe familiar with the probability concepts of a random variable and conditional probability.\nKnow that, when making inference for Normally-distributed data with known standard deviation σ, a random sample is used to estimate the value of the mean, μ.\nBe able to calculate and interpret confidence intervals for the mean of Normally-distributed data when the variance is known.\nIn the context of Bayesian statistics:\n\nbe familiar with the concepts of prior distribution, hyperparameter, likelihood, and posterior distribution;\nknow that the prior distribution should reflect your initial belief about the true value of the parameter;\nbe able to describe the roles of the hyperparameters in shaping the prior distribution.\n\n\nLEARNING OBJECTIVES: In the context of binary data with success probability of p:\n\nGiven data and a Normal prior for μ, calculate by hand from a formula the parameters of the posterior distribution of μ.\nGiven data and a Normal prior for μ, order, from largest to smallest, the prior mean of μ, the sample mean, and the posterior mean of μ.\nGiven data and a Normal prior for μ, obtain the posterior mean and variance of μ using an online interactive resource.\nCompare and contrast the interpretation of a frequentist (1−α)×100% confidence interval for μ with a Bayesian (1−α)×100% credible interval for μ.\nExplain the impact that different prior distributions have on the posterior distribution.\n\nACCOMPANYING ACTIVITY: See StatSpace\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "accepted-apps/2021-11-18-sampling-from-a-Normal-Distribution.html",
+    "href": "accepted-apps/2021-11-18-sampling-from-a-Normal-Distribution.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Flexible Learning in Statistics Team\nTITLE: Sampling from a Normal Distribution\nMAIN TOPIC: Sampling from a normal distribution, variability of the sample mean\nDESCRIPTION: Leads users through sampling from a normal distribution, showing distribution of the sample, and with multiple samples, the distribution of the sample mean. This includes the app and activity sheets. Main developer was Michael Whitlock.\nLINK TO DEPLOYED APP: https://statspace.elearning.ubc.ca/handle/123456789/42\nLICENSE: CC0\nLINK TO REPOSITORY:\nLEVEL OF DEPLOYMENT: ready for use\nE-MAIL ADDRESS: statspace@stat.ubc.ca\nCOURSES FOR USE: any intro stat course at any level\nPREREQUISITES: see resources\nLEARNING OBJECTIVES: see resources\nACCOMPANYING ACTIVITY: yes\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "accepted-apps/2022-02-23-sampling-from-a-non-Normally-distributed-population-CLT.html",
+    "href": "accepted-apps/2022-02-23-sampling-from-a-non-Normally-distributed-population-CLT.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Flexible Learning in Statistics Team\nTITLE: Sampling from a non-Normally distributed population (CLT)\nMAIN TOPIC: Central Limit Theorem\nDESCRIPTION: This web visualization is designed to be used after the students are familiar with the general principles of sampling. The Sampling from a Normal distribution visualization (linked under Related Resources) should be used first to introduce some of the basic concepts and the visual metaphors used here. Main developer was Michael Whitlock.\nLINK TO DEPLOYED APP: https://statspace.elearning.ubc.ca/handle/123456789/76\nLICENSE: CC0\nLINK TO REPOSITORY:\nLEVEL OF DEPLOYMENT: ready for use\nE-MAIL ADDRESS: statspace@stat.ubc.ca\nCOURSES FOR USE: any intro stat course at any level\nPREREQUISITES: see resources\nLEARNING OBJECTIVES: see resources\nACCOMPANYING ACTIVITY: yes\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "accepted-apps/2022-05-24-Bayesian-Analysis-of-Binary-Data.html",
+    "href": "accepted-apps/2022-05-24-Bayesian-Analysis-of-Binary-Data.html",
+    "title": " ",
+    "section": "",
+    "text": "AUTHOR(S): Gian Carlo Diluvi and Rodolfo Lourenzutti\nTITLE: Bayesian Analysis of Binary Data\nMAIN TOPIC: Interactive Bayesian inference\nDESCRIPTION: Learn more about Bayesian inference, including prior specification and posterior analysis, for binary data using an interactive online resource.\nLINK TO DEPLOYED APP: https://shiny-apps.stat.ubc.ca/FlexibleLearning/FirstBayes/Beta-Binomial/\n\n\n\n\n\n\n\nLicense information is optional on submission but will be required for posting in the repo:\n\n\n- LICENSE: CC BY-NC-SA 4.0\n\n\n\nThe following information is optional:\n\nLINK TO REPOSITORY: https://github.com/GiankDiluvi/first-bayes-r\nLEVEL OF DEPLOYMENT: Ready for use\nE-MAIL ADDRESS: gian.diluvi@stat.ubc.ca\nCOURSES FOR USE: STAT 305\nPREREQUISITES:\n\nBe familiar with the probability concepts of a random variable and conditional probability.\nKnow that the Bernoulli distribution (which corresponds to a Binomial distribution with n = 1) is used to model data that can only take two values, also known as binary data.\nKnow that, when making inference for binary data, a random sample is used to estimate the value of the probability of success, p.\nBe able to calculate and interpret approximate confidence intervals for the probability of success of binary data.\nIn the context of Bayesian statistics:\n\nbe familiar with the concepts of prior distribution, hyperparameter, likelihood, and posterior distribution;\nknow that the prior distribution should reflect your initial belief about the true value of the parameter;\nbe able to describe the roles of the hyperparameters in shaping the prior distribution\n\n\nLEARNING OBJECTIVES: In the context of binary data with success probability of p:\n\nGiven data and a Beta prior distribution for p, calculate by hand the parameters of the posterior distribution of p.\nGiven data and a Beta prior distribution for p, order, from largest to smallest, the prior mean of p, the sample mean, and the posterior mean of p.\nGiven data and a Beta prior, obtain the posterior mean and variance of p using an online interactive resource.\nCompare and contrast the interpretation of a frequentist (1−α)×100% confidence interval for p with a Bayesian (1 − α) × 100% credible interval for p.\nExplain the impact that different prior distributions have on the posterior distribution.\n\nACCOMPANYING ACTIVITY: See StatSpace\nADDITIONAL COMMENTS:"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "UBC Statistics Shiny App Hub",
+    "section": "",
+    "text": "On this page, you’ll find interactive Shiny apps and associated activities for different topics in Statistics and Data Science.\n\n\nraw = FileAttachment(\"resources.csv\").csv()\n\n// Multi-valued tags are semicolon-separated in the CSV\nresources = raw.map(d =&gt; ({\n  ...d,\n  topics: d.topics.split(\";\").map(s =&gt; s.trim()).filter(Boolean),\n  type: d.type.split(\";\").map(s =&gt; s.trim()).filter(Boolean)\n\n}))\n\n\n\nallTopics = [...new Set(resources.flatMap(d =&gt; d.topics))].sort()\nallTypes  = [...new Set(resources.flatMap(d =&gt; d.type))].sort()\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSearch\n\nviewof query = Inputs.text({placeholder: \"Search title, description, tags…\", width: \"100%\"})\n\n\n\n\n\n\nTopic\n\nviewof selTopics = Inputs.checkbox(allTopics)\n\n\n\n\n\n\nType\n\nviewof selTypes = Inputs.checkbox(allTypes)\n\n\n\n\n\n\n\n\n\nfiltered = resources.filter(d =&gt; {\n  const words = query.trim().toLowerCase().split(/\\s+/);\n  const haystack = [d.title, d.topics.join(\" \"), d.repo, d.type]\n    .join(\" \").toLowerCase();\n  const textOk = words.every(w =&gt; haystack.includes(w));\n\n  // Matches any selected topic; nothing selected = no filter\n  const topicOk = selTopics.length === 0 || selTopics.some(t =&gt; d.topics.includes(t));\n  const typeOk  = selTypes.length === 0  || selTypes.some(t =&gt; d.type.includes(t));\n\n  return textOk && topicOk && typeOk;\n})\n\nmd`**${filtered.length}** of ${resources.length} resources`\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nInputs.table(filtered, {\n  columns: [\"title\", \"topics\", \"repo\", \"type\"],\n  header: {title: \"Title\", topics: \"Topics\", repo: \"Repo\", type: \"Type\"},\n  format: {\n    title: (x, i, data) =&gt; htl.html`&lt;a href=\"${data[i].url}\" target=\"_blank\" rel=\"noopener\"&gt;${x}&lt;/a&gt;`,\n    repo: x =&gt; x ? htl.html`&lt;a href=\"${x}\" target=\"_blank\" rel=\"noopener\"&gt;Code&lt;/a&gt;` : \"\",\n    topics: x =&gt; x.join(\", \")\n  },\n  width: {title: 220, topics: 180, repo: 100, type: 110},\n  layout: \"auto\",\n  rows: 25,\n  required: false,\n  multiple: false\n})"
+  }
+]

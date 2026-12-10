@@ -1,0 +1,18 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - "app-pages/carrot-bootstrap/activity.qmd"
+
+website:
+  title: " "
+  navbar:
+    left: 
+      - href: index.qmd
+        text: Home
+      - submission.qmd
+
+format:
+  html:
+    theme: cosmo
+    page-layout: full

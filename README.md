@@ -1,3 +1,6 @@
+
+<!--- old 
+
 ### Submitting your app
 
 You can [submit your App as an Issue](https://github.com/UBC-STAT/shiny-apps/issues/new/choose) in this repository. This is the recommended way.
@@ -16,4 +19,4 @@ Resource | Topics | Details |  Author(s)  | Code
 [Sampling from a non-Normally distributed population (CLT)](https://statspace.elearning.ubc.ca/handle/123456789/76) | <ul><li>Central Limit Theorem</li></ul> | [link](https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-02-23-sampling-from-a-non-Normally-distributed-population-CLT.md) | Flexible Learning in Statistics Team | -
 [Bayesian Analysis of Binary Data](https://statspace.elearning.ubc.ca/handle/123456789/403) | <ul><li>Interactive Bayesian inference</li><li>Bernoulli data</li></ul> | [link](https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-05-24-Bayesian-Analysis-of-Binary-Data.md) | Gian Carlo Diluvi, Rodolfo Lourenzutti | [Repo](https://github.com/GiankDiluvi/first-bayes-r)
 [Bayesian Analysis of Normal Data](https://statspace.elearning.ubc.ca/handle/123456789/404) | <ul><li>Interactive Bayesian inference</li><li>Normal data</li></ul> | [link](https://github.com/UBC-STAT/shiny-apps/blob/main/accepted-apps/2022-04-24-Bayesian-Analysis-of-Normal-Data.md) | Gian Carlo Diluvi | [Repo](https://github.com/GiankDiluvi/first-bayes-r)
-
+--->
