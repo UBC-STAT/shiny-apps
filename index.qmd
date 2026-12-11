@@ -3,7 +3,9 @@ title: "UBC Statistics Shiny App Hub"
 format: html
 ---
 
-On this page, you'll find interactive Shiny apps and associated activities for different topics in Statistics and Data Science.
+On this page, you'll find interactive Shiny apps and associated activities for different topics in Statistics and Data Science. 
+
+Apps indicated with an asterisk (*) were created by members in UBC's Department of Statistics. 
 
 
 
@@ -100,4 +102,6 @@ Inputs.table(filtered, {
 ```
 :::
 :::::
+
+
 
