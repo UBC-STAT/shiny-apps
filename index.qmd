@@ -84,14 +84,14 @@ md`**${filtered.length}** of ${resources.length} resources`
 ```{ojs}
 //| echo: false
 Inputs.table(filtered, {
-  columns: ["title", "topics", "repo", "type"],
-  header: {title: "Title", topics: "Topics", repo: "Repo", type: "Type"},
+  columns: ["title", "topics", "repo", "type", "authors"],
+  header: {title: "Title", topics: "Topics", repo: "Repo", type: "Type", authors: "Author(s)"},
   format: {
     title: (x, i, data) => htl.html`<a href="${data[i].url}" target="_blank" rel="noopener">${x}</a>`,
     repo: x => x ? htl.html`<a href="${x}" target="_blank" rel="noopener">Code</a>` : "",
     topics: x => x.join(", ")
   },
-  width: {title: 220, topics: 180, repo: 100, type: 110},
+  width: {title: 220, topics: 180, repo: 80, type: 110, authors: 200},
   layout: "auto",
   rows: 25,
   required: false,
