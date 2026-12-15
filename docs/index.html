@@ -134,6 +134,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link" href="./submission.html"> 
 <span class="menu-text">Submit An App</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./licenses.html"> 
+<span class="menu-text">Licensing Your Work</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -177,132 +181,137 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     text-overflow: clip !important;
     vertical-align: top;
   }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+  .filter-bar .filter-search { flex: 0 1 320px; max-width: 320px; }
+  .filter-bar .filter-topics { flex: 2 1 400px; }
+  /* Lay the topic checkboxes out horizontally and let them wrap */
+  .filter-topics form > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+  }
 </style>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="25" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 24;"><span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a>raw <span class="op">=</span> <span class="fu">FileAttachment</span>(<span class="st">"resources.csv"</span>)<span class="op">.</span><span class="fu">csv</span>()</span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="co">// Multi-valued tags are semicolon-separated in the CSV</span></span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>resources <span class="op">=</span> raw<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> ({</span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>  <span class="op">...</span>d<span class="op">,</span></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>  <span class="dt">topics</span><span class="op">:</span> d<span class="op">.</span><span class="at">topics</span><span class="op">.</span><span class="fu">split</span>(<span class="st">";"</span>)<span class="op">.</span><span class="fu">map</span>(s <span class="kw">=&gt;</span> s<span class="op">.</span><span class="fu">trim</span>())<span class="op">.</span><span class="fu">filter</span>(<span class="bu">Boolean</span>)<span class="op">,</span></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>  <span class="dt">type</span><span class="op">:</span> d<span class="op">.</span><span class="at">type</span><span class="op">.</span><span class="fu">split</span>(<span class="st">";"</span>)<span class="op">.</span><span class="fu">map</span>(s <span class="kw">=&gt;</span> s<span class="op">.</span><span class="fu">trim</span>())<span class="op">.</span><span class="fu">filter</span>(<span class="bu">Boolean</span>)</span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>}))</span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>allTopics <span class="op">=</span> [<span class="op">...</span><span class="kw">new</span> <span class="bu">Set</span>(resources<span class="op">.</span><span class="fu">flatMap</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">topics</span>))]<span class="op">.</span><span class="fu">sort</span>()</span>
-<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>allTypes  <span class="op">=</span> [<span class="op">...</span><span class="kw">new</span> <span class="bu">Set</span>(resources<span class="op">.</span><span class="fu">flatMap</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">type</span>))]<span class="op">.</span><span class="fu">sort</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-1-1" data-nodetype="declaration">
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb1" data-startfrom="38" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 37;"><span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>raw <span class="op">=</span> <span class="fu">FileAttachment</span>(<span class="st">"resources.csv"</span>)<span class="op">.</span><span class="fu">csv</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
+<div id="ojs-cell-1" data-nodetype="declaration">
 
 </div>
 </div>
 </div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-1-2" data-nodetype="declaration">
-
-</div>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-1-3" data-nodetype="declaration">
-
-</div>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-1-4" data-nodetype="declaration">
-
-</div>
-</div>
-</div>
-</div>
-<div class="grid">
-<div class="g-col-12 g-col-md-3">
-<p><strong>Search</strong></p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="46" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 45;"><span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>viewof query <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">text</span>({<span class="dt">placeholder</span><span class="op">:</span> <span class="st">"Search title, description, tags…"</span><span class="op">,</span> <span class="dt">width</span><span class="op">:</span> <span class="st">"100%"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-display">
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb2" data-startfrom="44" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 43;"><span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a><span class="co">// Multi-valued tags are semicolon-separated in the CSV</span></span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a>resources <span class="op">=</span> raw<span class="op">.</span><span class="fu">map</span>(d <span class="kw">=&gt;</span> ({</span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a>  <span class="op">...</span>d<span class="op">,</span></span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a>  <span class="dt">topics</span><span class="op">:</span> d<span class="op">.</span><span class="at">topics</span><span class="op">.</span><span class="fu">split</span>(<span class="st">";"</span>)<span class="op">.</span><span class="fu">map</span>(s <span class="kw">=&gt;</span> s<span class="op">.</span><span class="fu">trim</span>())<span class="op">.</span><span class="fu">filter</span>(<span class="bu">Boolean</span>)<span class="op">,</span></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>  <span class="dt">type</span><span class="op">:</span> d<span class="op">.</span><span class="at">type</span><span class="op">.</span><span class="fu">split</span>(<span class="st">";"</span>)<span class="op">.</span><span class="fu">map</span>(s <span class="kw">=&gt;</span> s<span class="op">.</span><span class="fu">trim</span>())<span class="op">.</span><span class="fu">filter</span>(<span class="bu">Boolean</span>)</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>}))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
 <div id="ojs-cell-2" data-nodetype="declaration">
 
 </div>
 </div>
 </div>
-<p><strong>Topic</strong></p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="53" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 52;"><span id="cb3-53"><a href="#cb3-53" aria-hidden="true" tabindex="-1"></a>viewof selTopics <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">checkbox</span>(allTopics)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-display">
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb3" data-startfrom="55" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 54;"><span id="cb3-55"><a href="#cb3-55" aria-hidden="true" tabindex="-1"></a>allTopics <span class="op">=</span> [<span class="op">...</span><span class="kw">new</span> <span class="bu">Set</span>(resources<span class="op">.</span><span class="fu">flatMap</span>(d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">topics</span>))]<span class="op">.</span><span class="fu">sort</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
 <div id="ojs-cell-3" data-nodetype="declaration">
 
 </div>
 </div>
 </div>
-<p><strong>Type</strong></p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="62" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 61;"><span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>viewof selTypes <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">checkbox</span>(allTypes)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-display">
+<div class="cell hidden">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb4" data-startfrom="61" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 60;"><span id="cb4-61"><a href="#cb4-61" aria-hidden="true" tabindex="-1"></a><span class="co">// Declared here (hidden) and displayed in the filter bar below</span></span>
+<span id="cb4-62"><a href="#cb4-62" aria-hidden="true" tabindex="-1"></a>viewof query <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">text</span>({<span class="dt">placeholder</span><span class="op">:</span> <span class="st">"Search title, description, topics…"</span><span class="op">,</span> <span class="dt">width</span><span class="op">:</span> <span class="st">"100%"</span>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display hidden">
 <div id="ojs-cell-4" data-nodetype="declaration">
 
 </div>
 </div>
 </div>
-</div>
-<div class="g-col-12 g-col-md-9">
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="70" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 69;"><span id="cb5-70"><a href="#cb5-70" aria-hidden="true" tabindex="-1"></a>filtered <span class="op">=</span> resources<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> {</span>
-<span id="cb5-71"><a href="#cb5-71" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> words <span class="op">=</span> query<span class="op">.</span><span class="fu">trim</span>()<span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">split</span>(<span class="ss">/</span><span class="sc">\s+</span><span class="ss">/</span>)<span class="op">;</span></span>
-<span id="cb5-72"><a href="#cb5-72" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> haystack <span class="op">=</span> [d<span class="op">.</span><span class="at">title</span><span class="op">,</span> d<span class="op">.</span><span class="at">topics</span><span class="op">.</span><span class="fu">join</span>(<span class="st">" "</span>)<span class="op">,</span> d<span class="op">.</span><span class="at">repo</span><span class="op">,</span> d<span class="op">.</span><span class="at">type</span>]</span>
-<span id="cb5-73"><a href="#cb5-73" aria-hidden="true" tabindex="-1"></a>    <span class="op">.</span><span class="fu">join</span>(<span class="st">" "</span>)<span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">;</span></span>
-<span id="cb5-74"><a href="#cb5-74" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> textOk <span class="op">=</span> words<span class="op">.</span><span class="fu">every</span>(w <span class="kw">=&gt;</span> haystack<span class="op">.</span><span class="fu">includes</span>(w))<span class="op">;</span></span>
-<span id="cb5-75"><a href="#cb5-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-76"><a href="#cb5-76" aria-hidden="true" tabindex="-1"></a>  <span class="co">// Matches any selected topic; nothing selected = no filter</span></span>
-<span id="cb5-77"><a href="#cb5-77" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> topicOk <span class="op">=</span> selTopics<span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">0</span> <span class="op">||</span> selTopics<span class="op">.</span><span class="fu">some</span>(t <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">topics</span><span class="op">.</span><span class="fu">includes</span>(t))<span class="op">;</span></span>
-<span id="cb5-78"><a href="#cb5-78" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> typeOk  <span class="op">=</span> selTypes<span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">0</span>  <span class="op">||</span> selTypes<span class="op">.</span><span class="fu">some</span>(t <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">type</span><span class="op">.</span><span class="fu">includes</span>(t))<span class="op">;</span></span>
-<span id="cb5-79"><a href="#cb5-79" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-80"><a href="#cb5-80" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> textOk <span class="op">&amp;&amp;</span> topicOk <span class="op">&amp;&amp;</span> typeOk<span class="op">;</span></span>
-<span id="cb5-81"><a href="#cb5-81" aria-hidden="true" tabindex="-1"></a>})</span>
-<span id="cb5-82"><a href="#cb5-82" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-83"><a href="#cb5-83" aria-hidden="true" tabindex="-1"></a><span class="fu">md</span><span class="vs">`**</span><span class="sc">${</span>filtered<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs">** of </span><span class="sc">${</span>resources<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs"> resources`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-5-1" data-nodetype="declaration">
+<!-- Topic checkboxes (disabled). To restore: uncomment this cell, the topics div
+     in the filter bar, and the topicOk lines in `filtered`.
 
-</div>
-</div>
-</div>
-<div class="cell-output cell-output-display">
-<div>
-<div id="ojs-cell-5-2" data-nodetype="expression">
 
-</div>
-</div>
-</div>
-</div>
+:::::{.cell .hidden}
+
+```{.js .cell-code .hidden startFrom="71" source-offset="0"}
+viewof selTopics = Inputs.checkbox(allTopics)
+```
+
+::::{.cell-output .cell-output-display .hidden}
+
+:::{#ojs-cell-5 nodetype="declaration"}
+:::
+::::
+:::::
+-->
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb6" data-startfrom="87" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 86;"><span id="cb6-87"><a href="#cb6-87" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(filtered<span class="op">,</span> {</span>
-<span id="cb6-88"><a href="#cb6-88" aria-hidden="true" tabindex="-1"></a>  <span class="dt">columns</span><span class="op">:</span> [<span class="st">"title"</span><span class="op">,</span> <span class="st">"topics"</span><span class="op">,</span> <span class="st">"repo"</span><span class="op">,</span> <span class="st">"type"</span><span class="op">,</span> <span class="st">"authors"</span>]<span class="op">,</span></span>
-<span id="cb6-89"><a href="#cb6-89" aria-hidden="true" tabindex="-1"></a>  <span class="dt">header</span><span class="op">:</span> {<span class="dt">title</span><span class="op">:</span> <span class="st">"Title"</span><span class="op">,</span> <span class="dt">topics</span><span class="op">:</span> <span class="st">"Topics"</span><span class="op">,</span> <span class="dt">repo</span><span class="op">:</span> <span class="st">"Repo"</span><span class="op">,</span> <span class="dt">type</span><span class="op">:</span> <span class="st">"Type"</span><span class="op">,</span> <span class="dt">authors</span><span class="op">:</span> <span class="st">"Author(s)"</span>}<span class="op">,</span></span>
-<span id="cb6-90"><a href="#cb6-90" aria-hidden="true" tabindex="-1"></a>  <span class="dt">format</span><span class="op">:</span> {</span>
-<span id="cb6-91"><a href="#cb6-91" aria-hidden="true" tabindex="-1"></a>    <span class="dt">title</span><span class="op">:</span> (x<span class="op">,</span> i<span class="op">,</span> data) <span class="kw">=&gt;</span> htl<span class="op">.</span><span class="fu">html</span><span class="vs">`&lt;a href="</span><span class="sc">${</span>data[i]<span class="op">.</span><span class="at">url</span><span class="sc">}</span><span class="vs">" target="_blank" rel="noopener"&gt;</span><span class="sc">${</span>x<span class="sc">}</span><span class="vs">&lt;/a&gt;`</span><span class="op">,</span></span>
-<span id="cb6-92"><a href="#cb6-92" aria-hidden="true" tabindex="-1"></a>    <span class="dt">repo</span><span class="op">:</span> x <span class="kw">=&gt;</span> x <span class="op">?</span> htl<span class="op">.</span><span class="fu">html</span><span class="vs">`&lt;a href="</span><span class="sc">${</span>x<span class="sc">}</span><span class="vs">" target="_blank" rel="noopener"&gt;Code&lt;/a&gt;`</span> <span class="op">:</span> <span class="st">""</span><span class="op">,</span></span>
-<span id="cb6-93"><a href="#cb6-93" aria-hidden="true" tabindex="-1"></a>    <span class="dt">topics</span><span class="op">:</span> x <span class="kw">=&gt;</span> x<span class="op">.</span><span class="fu">join</span>(<span class="st">", "</span>)</span>
-<span id="cb6-94"><a href="#cb6-94" aria-hidden="true" tabindex="-1"></a>  }<span class="op">,</span></span>
-<span id="cb6-95"><a href="#cb6-95" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> {<span class="dt">title</span><span class="op">:</span> <span class="dv">220</span><span class="op">,</span> <span class="dt">topics</span><span class="op">:</span> <span class="dv">180</span><span class="op">,</span> <span class="dt">repo</span><span class="op">:</span> <span class="dv">80</span><span class="op">,</span> <span class="dt">type</span><span class="op">:</span> <span class="dv">110</span><span class="op">,</span> <span class="dt">authors</span><span class="op">:</span> <span class="dv">200</span>}<span class="op">,</span></span>
-<span id="cb6-96"><a href="#cb6-96" aria-hidden="true" tabindex="-1"></a>  <span class="dt">layout</span><span class="op">:</span> <span class="st">"auto"</span><span class="op">,</span></span>
-<span id="cb6-97"><a href="#cb6-97" aria-hidden="true" tabindex="-1"></a>  <span class="dt">rows</span><span class="op">:</span> <span class="dv">25</span><span class="op">,</span></span>
-<span id="cb6-98"><a href="#cb6-98" aria-hidden="true" tabindex="-1"></a>  <span class="dt">required</span><span class="op">:</span> <span class="kw">false</span><span class="op">,</span></span>
-<span id="cb6-99"><a href="#cb6-99" aria-hidden="true" tabindex="-1"></a>  <span class="dt">multiple</span><span class="op">:</span> <span class="kw">false</span></span>
-<span id="cb6-100"><a href="#cb6-100" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb5" data-startfrom="77" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 76;"><span id="cb5-77"><a href="#cb5-77" aria-hidden="true" tabindex="-1"></a><span class="co">// Topic checkboxes disabled. To restore, add this line back inside the div:</span></span>
+<span id="cb5-78"><a href="#cb5-78" aria-hidden="true" tabindex="-1"></a><span class="co">//   &lt;div class="filter-topics"&gt;&lt;strong&gt;Topic&lt;/strong&gt;&lt;br&gt;${viewof selTopics}&lt;/div&gt;</span></span>
+<span id="cb5-79"><a href="#cb5-79" aria-hidden="true" tabindex="-1"></a>htl<span class="op">.</span><span class="fu">html</span><span class="vs">`&lt;div class="filter-bar"&gt;</span></span>
+<span id="cb5-80"><a href="#cb5-80" aria-hidden="true" tabindex="-1"></a><span class="vs">  &lt;div class="filter-search"&gt;&lt;strong&gt;Search&lt;/strong&gt;&lt;br&gt;</span><span class="sc">${</span>viewof query<span class="sc">}</span><span class="vs">&lt;/div&gt;</span></span>
+<span id="cb5-81"><a href="#cb5-81" aria-hidden="true" tabindex="-1"></a><span class="vs">&lt;/div&gt;`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div id="ojs-cell-6" data-nodetype="expression">
 
 </div>
 </div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb6" data-startfrom="87" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 86;"><span id="cb6-87"><a href="#cb6-87" aria-hidden="true" tabindex="-1"></a>filtered <span class="op">=</span> resources<span class="op">.</span><span class="fu">filter</span>(d <span class="kw">=&gt;</span> {</span>
+<span id="cb6-88"><a href="#cb6-88" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> words <span class="op">=</span> query<span class="op">.</span><span class="fu">trim</span>()<span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">.</span><span class="fu">split</span>(<span class="ss">/</span><span class="sc">\s+</span><span class="ss">/</span>)<span class="op">;</span></span>
+<span id="cb6-89"><a href="#cb6-89" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> haystack <span class="op">=</span> [d<span class="op">.</span><span class="at">title</span><span class="op">,</span> d<span class="op">.</span><span class="at">topics</span><span class="op">.</span><span class="fu">join</span>(<span class="st">" "</span>)<span class="op">,</span> d<span class="op">.</span><span class="at">repo</span><span class="op">,</span> d<span class="op">.</span><span class="at">type</span>]</span>
+<span id="cb6-90"><a href="#cb6-90" aria-hidden="true" tabindex="-1"></a>    <span class="op">.</span><span class="fu">join</span>(<span class="st">" "</span>)<span class="op">.</span><span class="fu">toLowerCase</span>()<span class="op">;</span></span>
+<span id="cb6-91"><a href="#cb6-91" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> textOk <span class="op">=</span> words<span class="op">.</span><span class="fu">every</span>(w <span class="kw">=&gt;</span> haystack<span class="op">.</span><span class="fu">includes</span>(w))<span class="op">;</span></span>
+<span id="cb6-92"><a href="#cb6-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-93"><a href="#cb6-93" aria-hidden="true" tabindex="-1"></a>  <span class="co">// Topic filtering disabled (checkboxes commented out). To restore:</span></span>
+<span id="cb6-94"><a href="#cb6-94" aria-hidden="true" tabindex="-1"></a>  <span class="co">// const topicOk = selTopics.length === 0 || selTopics.some(t =&gt; d.topics.includes(t));</span></span>
+<span id="cb6-95"><a href="#cb6-95" aria-hidden="true" tabindex="-1"></a>  <span class="co">// return textOk &amp;&amp; topicOk;</span></span>
+<span id="cb6-96"><a href="#cb6-96" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-97"><a href="#cb6-97" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> textOk<span class="op">;</span></span>
+<span id="cb6-98"><a href="#cb6-98" aria-hidden="true" tabindex="-1"></a>})</span>
+<span id="cb6-99"><a href="#cb6-99" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-100"><a href="#cb6-100" aria-hidden="true" tabindex="-1"></a><span class="fu">md</span><span class="vs">`**</span><span class="sc">${</span>filtered<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs">** of </span><span class="sc">${</span>resources<span class="op">.</span><span class="at">length</span><span class="sc">}</span><span class="vs"> resources`</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-7-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-7-2" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code hidden" id="cb7" data-startfrom="104" data-source-offset="0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 103;"><span id="cb7-104"><a href="#cb7-104" aria-hidden="true" tabindex="-1"></a>Inputs<span class="op">.</span><span class="fu">table</span>(filtered<span class="op">,</span> {</span>
+<span id="cb7-105"><a href="#cb7-105" aria-hidden="true" tabindex="-1"></a>  <span class="dt">columns</span><span class="op">:</span> [<span class="st">"title"</span><span class="op">,</span> <span class="st">"description"</span><span class="op">,</span> <span class="st">"topics"</span><span class="op">,</span> <span class="st">"repo"</span><span class="op">,</span> <span class="st">"authors"</span><span class="op">,</span> <span class="st">"license"</span>]<span class="op">,</span></span>
+<span id="cb7-106"><a href="#cb7-106" aria-hidden="true" tabindex="-1"></a>  <span class="dt">header</span><span class="op">:</span> {<span class="dt">title</span><span class="op">:</span> <span class="st">"Title"</span><span class="op">,</span> <span class="dt">description</span><span class="op">:</span> <span class="st">"Description"</span><span class="op">,</span> <span class="dt">topics</span><span class="op">:</span> <span class="st">"Topics"</span><span class="op">,</span> <span class="dt">repo</span><span class="op">:</span> <span class="st">"Repo"</span><span class="op">,</span> <span class="dt">authors</span><span class="op">:</span> <span class="st">"Author(s)"</span><span class="op">,</span> <span class="dt">license</span><span class="op">:</span> <span class="st">"License"</span>}<span class="op">,</span></span>
+<span id="cb7-107"><a href="#cb7-107" aria-hidden="true" tabindex="-1"></a>  <span class="dt">format</span><span class="op">:</span> {</span>
+<span id="cb7-108"><a href="#cb7-108" aria-hidden="true" tabindex="-1"></a>    <span class="dt">title</span><span class="op">:</span> (x<span class="op">,</span> i<span class="op">,</span> data) <span class="kw">=&gt;</span> htl<span class="op">.</span><span class="fu">html</span><span class="vs">`&lt;a href="</span><span class="sc">${</span>data[i]<span class="op">.</span><span class="at">url</span><span class="sc">}</span><span class="vs">" target="_blank" rel="noopener"&gt;</span><span class="sc">${</span>x<span class="sc">}</span><span class="vs">&lt;/a&gt;`</span><span class="op">,</span></span>
+<span id="cb7-109"><a href="#cb7-109" aria-hidden="true" tabindex="-1"></a>    <span class="dt">repo</span><span class="op">:</span> x <span class="kw">=&gt;</span> x <span class="op">?</span> htl<span class="op">.</span><span class="fu">html</span><span class="vs">`&lt;a href="</span><span class="sc">${</span>x<span class="sc">}</span><span class="vs">" target="_blank" rel="noopener"&gt;Code&lt;/a&gt;`</span> <span class="op">:</span> <span class="st">""</span><span class="op">,</span></span>
+<span id="cb7-110"><a href="#cb7-110" aria-hidden="true" tabindex="-1"></a>    <span class="dt">topics</span><span class="op">:</span> x <span class="kw">=&gt;</span> x<span class="op">.</span><span class="fu">join</span>(<span class="st">", "</span>)</span>
+<span id="cb7-111"><a href="#cb7-111" aria-hidden="true" tabindex="-1"></a>  }<span class="op">,</span></span>
+<span id="cb7-112"><a href="#cb7-112" aria-hidden="true" tabindex="-1"></a>  <span class="dt">width</span><span class="op">:</span> {<span class="dt">title</span><span class="op">:</span> <span class="dv">220</span><span class="op">,</span> <span class="dt">description</span><span class="op">:</span> <span class="dv">300</span><span class="op">,</span> <span class="dt">topics</span><span class="op">:</span> <span class="dv">180</span><span class="op">,</span> <span class="dt">repo</span><span class="op">:</span> <span class="dv">80</span><span class="op">,</span> <span class="dt">authors</span><span class="op">:</span> <span class="dv">150</span><span class="op">,</span> <span class="dt">license</span><span class="op">:</span> <span class="dv">100</span>}<span class="op">,</span></span>
+<span id="cb7-113"><a href="#cb7-113" aria-hidden="true" tabindex="-1"></a>  <span class="dt">layout</span><span class="op">:</span> <span class="st">"auto"</span><span class="op">,</span></span>
+<span id="cb7-114"><a href="#cb7-114" aria-hidden="true" tabindex="-1"></a>  <span class="dt">rows</span><span class="op">:</span> <span class="dv">25</span><span class="op">,</span></span>
+<span id="cb7-115"><a href="#cb7-115" aria-hidden="true" tabindex="-1"></a>  <span class="dt">required</span><span class="op">:</span> <span class="kw">false</span><span class="op">,</span></span>
+<span id="cb7-116"><a href="#cb7-116" aria-hidden="true" tabindex="-1"></a>  <span class="dt">multiple</span><span class="op">:</span> <span class="kw">false</span></span>
+<span id="cb7-117"><a href="#cb7-117" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div id="ojs-cell-8" data-nodetype="expression">
+
 </div>
 </div>
 </div>
@@ -311,7 +320,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 </main> <!-- /main -->
 <script type="ojs-module-contents">
-eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InJhdyA9IEZpbGVBdHRhY2htZW50KFwicmVzb3VyY2VzLmNzdlwiKS5jc3YoKVxuXG4vLyBNdWx0aS12YWx1ZWQgdGFncyBhcmUgc2VtaWNvbG9uLXNlcGFyYXRlZCBpbiB0aGUgQ1NWXG5yZXNvdXJjZXMgPSByYXcubWFwKGQgPT4gKHtcbiAgLi4uZCxcbiAgdG9waWNzOiBkLnRvcGljcy5zcGxpdChcIjtcIikubWFwKHMgPT4gcy50cmltKCkpLmZpbHRlcihCb29sZWFuKSxcbiAgdHlwZTogZC50eXBlLnNwbGl0KFwiO1wiKS5tYXAocyA9PiBzLnRyaW0oKSkuZmlsdGVyKEJvb2xlYW4pXG5cbn0pKVxuXG5cblxuYWxsVG9waWNzID0gWy4uLm5ldyBTZXQocmVzb3VyY2VzLmZsYXRNYXAoZCA9PiBkLnRvcGljcykpXS5zb3J0KClcbmFsbFR5cGVzICA9IFsuLi5uZXcgU2V0KHJlc291cmNlcy5mbGF0TWFwKGQgPT4gZC50eXBlKSldLnNvcnQoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIHF1ZXJ5ID0gSW5wdXRzLnRleHQoe3BsYWNlaG9sZGVyOiBcIlNlYXJjaCB0aXRsZSwgZGVzY3JpcHRpb24sIHRhZ3PigKZcIiwgd2lkdGg6IFwiMTAwJVwifSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMyIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InZpZXdvZiBzZWxUb3BpY3MgPSBJbnB1dHMuY2hlY2tib3goYWxsVG9waWNzKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC00IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoidmlld29mIHNlbFR5cGVzID0gSW5wdXRzLmNoZWNrYm94KGFsbFR5cGVzKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC01IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiZmlsdGVyZWQgPSByZXNvdXJjZXMuZmlsdGVyKGQgPT4ge1xuICBjb25zdCB3b3JkcyA9IHF1ZXJ5LnRyaW0oKS50b0xvd2VyQ2FzZSgpLnNwbGl0KC9cXHMrLyk7XG4gIGNvbnN0IGhheXN0YWNrID0gW2QudGl0bGUsIGQudG9waWNzLmpvaW4oXCIgXCIpLCBkLnJlcG8sIGQudHlwZV1cbiAgICAuam9pbihcIiBcIikudG9Mb3dlckNhc2UoKTtcbiAgY29uc3QgdGV4dE9rID0gd29yZHMuZXZlcnkodyA9PiBoYXlzdGFjay5pbmNsdWRlcyh3KSk7XG5cbiAgLy8gTWF0Y2hlcyBhbnkgc2VsZWN0ZWQgdG9waWM7IG5vdGhpbmcgc2VsZWN0ZWQgPSBubyBmaWx0ZXJcbiAgY29uc3QgdG9waWNPayA9IHNlbFRvcGljcy5sZW5ndGggPT09IDAgfHwgc2VsVG9waWNzLnNvbWUodCA9PiBkLnRvcGljcy5pbmNsdWRlcyh0KSk7XG4gIGNvbnN0IHR5cGVPayAgPSBzZWxUeXBlcy5sZW5ndGggPT09IDAgIHx8IHNlbFR5cGVzLnNvbWUodCA9PiBkLnR5cGUuaW5jbHVkZXModCkpO1xuXG4gIHJldHVybiB0ZXh0T2sgJiYgdG9waWNPayAmJiB0eXBlT2s7XG59KVxuXG5tZGAqKiR7ZmlsdGVyZWQubGVuZ3RofSoqIG9mICR7cmVzb3VyY2VzLmxlbmd0aH0gcmVzb3VyY2VzYFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC02IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiSW5wdXRzLnRhYmxlKGZpbHRlcmVkLCB7XG4gIGNvbHVtbnM6IFtcInRpdGxlXCIsIFwidG9waWNzXCIsIFwicmVwb1wiLCBcInR5cGVcIiwgXCJhdXRob3JzXCJdLFxuICBoZWFkZXI6IHt0aXRsZTogXCJUaXRsZVwiLCB0b3BpY3M6IFwiVG9waWNzXCIsIHJlcG86IFwiUmVwb1wiLCB0eXBlOiBcIlR5cGVcIiwgYXV0aG9yczogXCJBdXRob3IocylcIn0sXG4gIGZvcm1hdDoge1xuICAgIHRpdGxlOiAoeCwgaSwgZGF0YSkgPT4gaHRsLmh0bWxgPGEgaHJlZj1cIiR7ZGF0YVtpXS51cmx9XCIgdGFyZ2V0PVwiX2JsYW5rXCIgcmVsPVwibm9vcGVuZXJcIj4ke3h9PC9hPmAsXG4gICAgcmVwbzogeCA9PiB4ID8gaHRsLmh0bWxgPGEgaHJlZj1cIiR7eH1cIiB0YXJnZXQ9XCJfYmxhbmtcIiByZWw9XCJub29wZW5lclwiPkNvZGU8L2E+YCA6IFwiXCIsXG4gICAgdG9waWNzOiB4ID0+IHguam9pbihcIiwgXCIpXG4gIH0sXG4gIHdpZHRoOiB7dGl0bGU6IDIyMCwgdG9waWNzOiAxODAsIHJlcG86IDgwLCB0eXBlOiAxMTAsIGF1dGhvcnM6IDIwMH0sXG4gIGxheW91dDogXCJhdXRvXCIsXG4gIHJvd3M6IDI1LFxuICByZXF1aXJlZDogZmFsc2UsXG4gIG11bHRpcGxlOiBmYWxzZVxufSlcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgncXVlcnknKSJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldFF1aWV0Iiwic291cmNlIjoic2hpbnlJbnB1dCgnc2VsVG9waWNzJykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3NlbFR5cGVzJykifV19
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6InJhdyA9IEZpbGVBdHRhY2htZW50KFwicmVzb3VyY2VzLmNzdlwiKS5jc3YoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC0yIiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiLy8gTXVsdGktdmFsdWVkIHRhZ3MgYXJlIHNlbWljb2xvbi1zZXBhcmF0ZWQgaW4gdGhlIENTVlxucmVzb3VyY2VzID0gcmF3Lm1hcChkID0+ICh7XG4gIC4uLmQsXG4gIHRvcGljczogZC50b3BpY3Muc3BsaXQoXCI7XCIpLm1hcChzID0+IHMudHJpbSgpKS5maWx0ZXIoQm9vbGVhbiksXG4gIHR5cGU6IGQudHlwZS5zcGxpdChcIjtcIikubWFwKHMgPT4gcy50cmltKCkpLmZpbHRlcihCb29sZWFuKVxufSkpXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTMiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJhbGxUb3BpY3MgPSBbLi4ubmV3IFNldChyZXNvdXJjZXMuZmxhdE1hcChkID0+IGQudG9waWNzKSldLnNvcnQoKVxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0IiwiY2VsbE5hbWUiOiJvanMtY2VsbC00IiwiaW5saW5lIjpmYWxzZSwic291cmNlIjoiLy8gRGVjbGFyZWQgaGVyZSAoaGlkZGVuKSBhbmQgZGlzcGxheWVkIGluIHRoZSBmaWx0ZXIgYmFyIGJlbG93XG52aWV3b2YgcXVlcnkgPSBJbnB1dHMudGV4dCh7cGxhY2Vob2xkZXI6IFwiU2VhcmNoIHRpdGxlLCBkZXNjcmlwdGlvbiwgdG9waWNz4oCmXCIsIHdpZHRoOiBcIjEwMCVcIn0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTUiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJ2aWV3b2Ygc2VsVG9waWNzID0gSW5wdXRzLmNoZWNrYm94KGFsbFRvcGljcylcbiJ9LHsibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtNiIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6Ii8vIFRvcGljIGNoZWNrYm94ZXMgZGlzYWJsZWQuIFRvIHJlc3RvcmUsIGFkZCB0aGlzIGxpbmUgYmFjayBpbnNpZGUgdGhlIGRpdjpcbi8vICAgPGRpdiBjbGFzcz1cImZpbHRlci10b3BpY3NcIj48c3Ryb25nPlRvcGljPC9zdHJvbmc+PGJyPiR7dmlld29mIHNlbFRvcGljc308L2Rpdj5cbmh0bC5odG1sYDxkaXYgY2xhc3M9XCJmaWx0ZXItYmFyXCI+XG4gIDxkaXYgY2xhc3M9XCJmaWx0ZXItc2VhcmNoXCI+PHN0cm9uZz5TZWFyY2g8L3N0cm9uZz48YnI+JHt2aWV3b2YgcXVlcnl9PC9kaXY+XG48L2Rpdj5gXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTciLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJmaWx0ZXJlZCA9IHJlc291cmNlcy5maWx0ZXIoZCA9PiB7XG4gIGNvbnN0IHdvcmRzID0gcXVlcnkudHJpbSgpLnRvTG93ZXJDYXNlKCkuc3BsaXQoL1xccysvKTtcbiAgY29uc3QgaGF5c3RhY2sgPSBbZC50aXRsZSwgZC50b3BpY3Muam9pbihcIiBcIiksIGQucmVwbywgZC50eXBlXVxuICAgIC5qb2luKFwiIFwiKS50b0xvd2VyQ2FzZSgpO1xuICBjb25zdCB0ZXh0T2sgPSB3b3Jkcy5ldmVyeSh3ID0+IGhheXN0YWNrLmluY2x1ZGVzKHcpKTtcblxuICAvLyBUb3BpYyBmaWx0ZXJpbmcgZGlzYWJsZWQgKGNoZWNrYm94ZXMgY29tbWVudGVkIG91dCkuIFRvIHJlc3RvcmU6XG4gIC8vIGNvbnN0IHRvcGljT2sgPSBzZWxUb3BpY3MubGVuZ3RoID09PSAwIHx8IHNlbFRvcGljcy5zb21lKHQgPT4gZC50b3BpY3MuaW5jbHVkZXModCkpO1xuICAvLyByZXR1cm4gdGV4dE9rICYmIHRvcGljT2s7XG5cbiAgcmV0dXJuIHRleHRPaztcbn0pXG5cbm1kYCoqJHtmaWx0ZXJlZC5sZW5ndGh9Kiogb2YgJHtyZXNvdXJjZXMubGVuZ3RofSByZXNvdXJjZXNgXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXQiLCJjZWxsTmFtZSI6Im9qcy1jZWxsLTgiLCJpbmxpbmUiOmZhbHNlLCJzb3VyY2UiOiJJbnB1dHMudGFibGUoZmlsdGVyZWQsIHtcbiAgY29sdW1uczogW1widGl0bGVcIiwgXCJkZXNjcmlwdGlvblwiLCBcInRvcGljc1wiLCBcInJlcG9cIiwgXCJhdXRob3JzXCIsIFwibGljZW5zZVwiXSxcbiAgaGVhZGVyOiB7dGl0bGU6IFwiVGl0bGVcIiwgZGVzY3JpcHRpb246IFwiRGVzY3JpcHRpb25cIiwgdG9waWNzOiBcIlRvcGljc1wiLCByZXBvOiBcIlJlcG9cIiwgYXV0aG9yczogXCJBdXRob3IocylcIiwgbGljZW5zZTogXCJMaWNlbnNlXCJ9LFxuICBmb3JtYXQ6IHtcbiAgICB0aXRsZTogKHgsIGksIGRhdGEpID0+IGh0bC5odG1sYDxhIGhyZWY9XCIke2RhdGFbaV0udXJsfVwiIHRhcmdldD1cIl9ibGFua1wiIHJlbD1cIm5vb3BlbmVyXCI+JHt4fTwvYT5gLFxuICAgIHJlcG86IHggPT4geCA/IGh0bC5odG1sYDxhIGhyZWY9XCIke3h9XCIgdGFyZ2V0PVwiX2JsYW5rXCIgcmVsPVwibm9vcGVuZXJcIj5Db2RlPC9hPmAgOiBcIlwiLFxuICAgIHRvcGljczogeCA9PiB4LmpvaW4oXCIsIFwiKVxuICB9LFxuICB3aWR0aDoge3RpdGxlOiAyMjAsIGRlc2NyaXB0aW9uOiAzMDAsIHRvcGljczogMTgwLCByZXBvOiA4MCwgYXV0aG9yczogMTUwLCBsaWNlbnNlOiAxMDB9LFxuICBsYXlvdXQ6IFwiYXV0b1wiLFxuICByb3dzOiAyNSxcbiAgcmVxdWlyZWQ6IGZhbHNlLFxuICBtdWx0aXBsZTogZmFsc2Vcbn0pXG4ifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3F1ZXJ5JykifSx7Im1ldGhvZE5hbWUiOiJpbnRlcnByZXRRdWlldCIsInNvdXJjZSI6InNoaW55SW5wdXQoJ3NlbFRvcGljcycpIn1dfQ==
 </script>
 <script type="module">
 if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }

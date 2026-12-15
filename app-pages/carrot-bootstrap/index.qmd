@@ -2,8 +2,15 @@
 title: "Bootstrapping with Carrots 🥕"
 author: Grace Tompkins, Justin Zhang, Flexible Learning Group
 format: html
+
 ---
 
+
+```{=html}
+<iframe src="https://shiny-apps.stat.ubc.ca/bootstrapping-carrots/"
+        width="100%" height="600" style="border:1px solid #ccc;"
+        loading="lazy"></iframe>
+```
 
 ## Description
 
@@ -12,6 +19,9 @@ Connect the dots between the population, sample, and bootstrap sample with this 
 A farmer has been tending to a large field of carrots and would like to evaluate their growth. The farmer is only willing to give you 30 random carrots to assess their growth.
 
 **This applet and associated activity was tested with small group of undergraduate students.**
+
+
+
 
 ## Learning outcomes:
 
@@ -27,15 +37,11 @@ After the activity, students will be able to:
 
 ## Materials Needed
 
--   Activity: <a href="activity.pdf" class="btn btn-outline-primary btn-sm" download>Download Activity PDF</a> <a href="activity.qmd?raw=true" class="btn btn-outline-primary btn-sm" download="activity.qmd">Download Activity Source File (.qmd)</a>. (*If you'd like to edit the activity, download and edit the source file.*)
+-   Activity: <a href="activity.pdf" class="btn btn-outline-primary btn-sm" download>Download Activity PDF</a> <a href="activity.qmd?raw=true" class="btn btn-outline-primary btn-sm" download="activity.qmd">Download Activity Source File (.qmd)</a> (*If you'd like to edit the activity, you can download and edit the source file.*)
 
 -   Link to Applet: <https://shiny-apps.stat.ubc.ca/bootstrapping-carrots/>
 
-```{=html}
-<iframe src="https://shiny-apps.stat.ubc.ca/bootstrapping-carrots/"
-        width="100%" height="600" style="border:1px solid #ccc;"
-        loading="lazy"></iframe>
-```
+
 
 
 
@@ -54,3 +60,9 @@ After the activity, students will be able to:
 -   *"\[using only the\] Jupyter worksheets \[and not the applet\], I had misconceptions about the whole concept at first"*
 
 -   *"It's nice that the worksheet tells you the record the means"*
+
+
+## Licensing and Use
+
+The code, app, and resources are published under a {{< fa brands creative-commons >}} [CC BY-NC-SA 4.0 License](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+

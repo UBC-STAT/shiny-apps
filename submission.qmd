@@ -3,5 +3,6 @@ title: "Submit An App"
 format: html
 ---
 
+We are happy to include your app, or others you've found useful, in our repository! 
 
-You can [submit your App as an Issue](https://github.com/UBC-STAT/shiny-apps/issues/new/choose) in the associated GitHub repository. 
+You can [submit your App as an Issue](https://github.com/UBC-STAT/shiny-apps/issues/new/choose) in our associated GitHub repository. 

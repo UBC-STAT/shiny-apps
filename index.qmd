@@ -7,8 +7,6 @@ On this page, you'll find interactive Shiny apps and associated activities for d
 
 Apps indicated with an asterisk (*) were created by members in UBC's Department of Statistics. 
 
-
-
 ```{=html}
 <style>
   table td {
@@ -17,54 +15,73 @@ Apps indicated with an asterisk (*) were created by members in UBC's Department 
     text-overflow: clip !important;
     vertical-align: top;
   }
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+  .filter-bar .filter-search { flex: 0 1 320px; max-width: 320px; }
+  .filter-bar .filter-topics { flex: 2 1 400px; }
+  /* Lay the topic checkboxes out horizontally and let them wrap */
+  .filter-topics form > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+  }
 </style>
 ```
 
 ```{ojs}
 //| echo: false
+//| output: false
 raw = FileAttachment("resources.csv").csv()
+```
 
+```{ojs}
+//| echo: false
+//| output: false
 // Multi-valued tags are semicolon-separated in the CSV
 resources = raw.map(d => ({
   ...d,
   topics: d.topics.split(";").map(s => s.trim()).filter(Boolean),
   type: d.type.split(";").map(s => s.trim()).filter(Boolean)
-
 }))
+```
 
-
-
+```{ojs}
+//| echo: false
+//| output: false
 allTopics = [...new Set(resources.flatMap(d => d.topics))].sort()
-allTypes  = [...new Set(resources.flatMap(d => d.type))].sort()
 ```
-
-::::: grid
-::: {.g-col-12 .g-col-md-3}
-**Search**
 
 ```{ojs}
 //| echo: false
-viewof query = Inputs.text({placeholder: "Search title, description, tags…", width: "100%"})
+//| output: false
+// Declared here (hidden) and displayed in the filter bar below
+viewof query = Inputs.text({placeholder: "Search title, description, topics…", width: "100%"})
 ```
 
-**Topic**
+<!-- Topic checkboxes (disabled). To restore: uncomment this cell, the topics div
+     in the filter bar, and the topicOk lines in `filtered`.
 
 ```{ojs}
 //| echo: false
+//| output: false
 viewof selTopics = Inputs.checkbox(allTopics)
 ```
-
-
-
-**Type**
+-->
 
 ```{ojs}
 //| echo: false
-viewof selTypes = Inputs.checkbox(allTypes)
+// Topic checkboxes disabled. To restore, add this line back inside the div:
+//   <div class="filter-topics"><strong>Topic</strong><br>${viewof selTopics}</div>
+htl.html`<div class="filter-bar">
+  <div class="filter-search"><strong>Search</strong><br>${viewof query}</div>
+</div>`
 ```
-:::
 
-::: {.g-col-12 .g-col-md-9}
 ```{ojs}
 //| echo: false
 filtered = resources.filter(d => {
@@ -73,11 +90,11 @@ filtered = resources.filter(d => {
     .join(" ").toLowerCase();
   const textOk = words.every(w => haystack.includes(w));
 
-  // Matches any selected topic; nothing selected = no filter
-  const topicOk = selTopics.length === 0 || selTopics.some(t => d.topics.includes(t));
-  const typeOk  = selTypes.length === 0  || selTypes.some(t => d.type.includes(t));
+  // Topic filtering disabled (checkboxes commented out). To restore:
+  // const topicOk = selTopics.length === 0 || selTopics.some(t => d.topics.includes(t));
+  // return textOk && topicOk;
 
-  return textOk && topicOk && typeOk;
+  return textOk;
 })
 
 md`**${filtered.length}** of ${resources.length} resources`
@@ -86,22 +103,17 @@ md`**${filtered.length}** of ${resources.length} resources`
 ```{ojs}
 //| echo: false
 Inputs.table(filtered, {
-  columns: ["title", "topics", "repo", "type", "authors"],
-  header: {title: "Title", topics: "Topics", repo: "Repo", type: "Type", authors: "Author(s)"},
+  columns: ["title", "description", "topics", "repo", "authors", "license"],
+  header: {title: "Title", description: "Description", topics: "Topics", repo: "Repo", authors: "Author(s)", license: "License"},
   format: {
     title: (x, i, data) => htl.html`<a href="${data[i].url}" target="_blank" rel="noopener">${x}</a>`,
     repo: x => x ? htl.html`<a href="${x}" target="_blank" rel="noopener">Code</a>` : "",
     topics: x => x.join(", ")
   },
-  width: {title: 220, topics: 180, repo: 80, type: 110, authors: 200},
+  width: {title: 220, description: 300, topics: 180, repo: 80, authors: 150, license: 100},
   layout: "auto",
   rows: 25,
   required: false,
   multiple: false
 })
 ```
-:::
-:::::
-
-
-
